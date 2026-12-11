@@ -1,4 +1,4 @@
-Data Structures and Algorithms
+<h1>Data Structures and Algorithms</h1>
 
 Welcome to my Data Structures and Algorithms (DSA) repository. This space serves as a structured log of my continuous learning, practice, and problem-solving journey, primarily following Striver's A2Z DSA Course.
 
