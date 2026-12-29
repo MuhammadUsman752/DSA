@@ -1,9 +1,9 @@
 def binary(arr,n):
     low=0
     high=n-1
+    mini=float("inf")
     while(low<=high):
         mid=(low+high)//2
-        mini=float("inf")
         if(arr[low]<=arr[high]):
             mini=min(arr[low],mini)
             break
