@@ -9,10 +9,10 @@ def binary(arr,n):
             break
         if(arr[low]<=arr[mid]):
             mini=min(arr[low],mini)
-            high=mid-1
+            low=mid+1
         else:
             mini=min(arr[mid],mini)
-            low=mid+1
+            high=mid-1
         return arr[mini]
 
 #======================================================
