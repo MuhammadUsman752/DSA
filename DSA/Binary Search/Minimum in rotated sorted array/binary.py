@@ -6,6 +6,7 @@ def binary(arr,n):
         mini=float("inf")
         if(arr[low]<=arr[high]):
             mini=min(arr[low],mini)
+            break
         if(arr[low]<=arr[mid]):
             mini=min(arr[low],mini)
             high=mid-1
