@@ -8,8 +8,10 @@ def binary(arr,n):
             mini=min(arr[low],mini)
         if(arr[low]<=arr[mid]):
             mini=min(arr[low],mini)
+            high=mid-1
         else:
             mini=min(arr[mid],mini)
+            low=mid+1
         return arr[mini]
 
 #======================================================
